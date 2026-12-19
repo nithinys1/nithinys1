@@ -5,7 +5,7 @@
 </p>
 
 ### 🚀 AI Engineer | GenAI & Agentic Systems Specialist
-**3+ Years of Experience** in architecting scalable AI solutions, specializing in **Generative AI**, **Agentic Workflows**, and **Robust MLOps Pipelines**.
+**4 Years of Experience** in architecting scalable AI solutions, specializing in **Generative AI**, **Agentic Workflows**, and **Robust MLOps Pipelines**.
 
 ---
 
